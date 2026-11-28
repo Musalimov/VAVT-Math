@@ -126,8 +126,8 @@ header {
 .group h2 {
   font-family: 'Source Serif 4', Georgia, serif;
   font-weight: 600;
-  font-size: 1.05rem;
-  color: var(--muted);
+  font-size: 1.45rem;
+  color: var(--ink);
   margin: 0 0 0.8rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--line);
@@ -275,4 +275,199 @@ footer {
 }
 footer a {
   color: var(--accent);
+}
+.info a {
+  color: var(--accent);
+  white-space: nowrap;
+}
+.src {
+  margin-top: 2.4rem;
+  scroll-margin-top: 1rem;
+}
+.src h2 {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-weight: 600;
+  font-size: 1.45rem;
+  color: var(--ink);
+  margin: 0 0 0.8rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--line);
+}
+.src p {
+  margin: 0 0 0.8rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.src ul {
+  margin: 0 0 0.8rem;
+  padding: 1rem 1.1rem 1rem 2.2rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  font-size: 0.92rem;
+  display: grid;
+  gap: 0.45rem;
+}
+.src a {
+  color: var(--accent);
+}
+.src .note {
+  font-size: 0.84rem;
+}
+/* Шапка: текст слева, рисунок справа (на узких экранах рисунок скрыт) */
+.hero {
+  --h-grid: rgba(31, 122, 153, 0.16);
+  --h-ax: rgba(22, 24, 29, 0.35);
+  --h-i: #2e9e4f;
+  --h-j: #d9473b;
+  --h-par: rgba(214, 170, 30, 0.22);
+  --h-par-line: #c7a017;
+  --h-eig: #8b5cc4;
+  --h-bell: #1f7a99;
+  --h-area: rgba(46, 158, 79, 0.22);
+  --h-n1: #1f7a99;
+  --h-n2: #e07b24;
+}
+:root[data-theme='dark'] .hero {
+  --h-grid: rgba(88, 196, 221, 0.13);
+  --h-ax: rgba(236, 238, 242, 0.45);
+  --h-i: #6cd17f;
+  --h-j: #ff6b5e;
+  --h-par: rgba(230, 200, 74, 0.2);
+  --h-par-line: #e6c84a;
+  --h-eig: #c28bf5;
+  --h-bell: #58c4dd;
+  --h-area: rgba(108, 209, 127, 0.22);
+  --h-n1: #58c4dd;
+  --h-n2: #f5a04a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .hero {
+    --h-grid: rgba(88, 196, 221, 0.13);
+    --h-ax: rgba(236, 238, 242, 0.45);
+    --h-i: #6cd17f;
+    --h-j: #ff6b5e;
+    --h-par: rgba(230, 200, 74, 0.2);
+    --h-par-line: #e6c84a;
+    --h-eig: #c28bf5;
+    --h-bell: #58c4dd;
+    --h-area: rgba(108, 209, 127, 0.22);
+    --h-n1: #58c4dd;
+    --h-n2: #f5a04a;
+  }
+}
+.hero-art {
+  display: none;
+}
+@media (min-width: 820px) {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    align-items: center;
+    gap: 2rem;
+    min-height: 360px;
+  }
+  .hero h1 {
+    font-size: clamp(2.2rem, 4.2vw, 3.4rem);
+    line-height: 1.08;
+    margin-bottom: 1rem;
+  }
+  .hero p {
+    font-size: 1.12rem;
+  }
+  .hero-art {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    -webkit-mask-image: radial-gradient(ellipse 72% 70% at 55% 50%, #000 62%, transparent 100%);
+    mask-image: radial-gradient(ellipse 72% 70% at 55% 50%, #000 62%, transparent 100%);
+  }
+}
+.hero-art .h-grid {
+  stroke: var(--h-grid);
+  stroke-width: 1;
+  fill: none;
+}
+.hero-art .h-ax {
+  stroke: var(--h-ax);
+  stroke-width: 1.4;
+  fill: none;
+}
+.hero-art .h-par {
+  fill: var(--h-par);
+  stroke: var(--h-par-line);
+  stroke-width: 1.5;
+}
+.hero-art .h-eig {
+  stroke: var(--h-eig);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 6;
+  fill: none;
+}
+.hero-art .h-vi,
+.hero-art .h-vj {
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  fill: none;
+}
+.hero-art .h-vi {
+  stroke: var(--h-i);
+}
+.hero-art .h-vj {
+  stroke: var(--h-j);
+}
+.hero-art .h-vih {
+  fill: var(--h-i);
+}
+.hero-art .h-vjh {
+  fill: var(--h-j);
+}
+.hero-art .h-o {
+  fill: var(--ink);
+}
+.hero-art .h-bell {
+  stroke: var(--h-bell);
+  stroke-width: 2.5;
+  fill: none;
+}
+.hero-art .h-area {
+  fill: var(--h-area);
+}
+.hero-art .h-cut {
+  stroke: var(--h-par-line);
+  stroke-width: 1.5;
+  fill: none;
+}
+.hero-art .h-tree {
+  stroke: var(--muted);
+  stroke-width: 1.2;
+  fill: none;
+  opacity: 0.7;
+}
+.hero-art .h-path {
+  stroke: var(--h-par-line);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  fill: none;
+}
+.hero-art .h-na {
+  fill: var(--h-n1);
+}
+.hero-art .h-nb {
+  fill: var(--h-n2);
+}
+.hero-art .h-leaf {
+  fill: var(--muted);
+}
+.hero-art .h-chip rect {
+  fill: var(--card);
+  stroke: var(--line);
+}
+.hero-art .h-chip text {
+  fill: var(--ink);
+  font:
+    italic 600 19px 'Source Serif 4',
+    Georgia,
+    serif;
 }

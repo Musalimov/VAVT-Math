@@ -121,9 +121,22 @@
       i1h: 'Работает офлайн',
       i1: 'Каждое приложение — один HTML-файл. Скачайте его и откройте двойным щелчком: интернет не нужен.',
       i2h: 'По материалам курса',
-      i2: 'Задачи, обозначения и алгоритмы взяты из учебников и задачников ВАВТ, ответы сверены со сборниками.',
-      i3h: 'Ничего не собирается',
+      i2: 'Задачи, обозначения и алгоритмы взяты из учебников и задачников ВАВТ, ответы сверены со сборниками. <a href="#src">Источники</a>',
+      i3h: 'Данные не собираются',
       i3: 'Настройки и отметки «прочитано» хранятся только в вашем браузере. Никаких аккаунтов и аналитики.',
+      srcH: 'На чём основано',
+      srcLead:
+        'Тренажёры используют те же обозначения и приёмы, что и курсы ВАВТ, чтобы ваши решения совпадали с семинарскими. Номера задач и краткие условия даны для удобства, полные условия — в пособиях.',
+      srcList:
+        '<li><b>Линейная алгебра</b> — наглядный подход видеокурса 3Blue1Brown <a href="https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab"><i>Essence of linear algebra</i></a> (Грант Сандерсон).</li>' +
+        '<li><b>Методы оптимальных решений</b> — Д. Д. Киселев, «Избранные лекции по методам оптимизации» (ВАВТ, 2020), и материалы семинаров.</li>' +
+        '<li><b>Теория вероятностей</b> — А. А. Басистов и др., «Теория вероятностей. Методические указания и сборник задач» (ВАВТ, 2014). Как и в задачнике, Φ(x) — функция распределения N(0; 1), то есть интеграл от −∞. Если у вас Φ₀(x) (функция Лапласа от 0), включите её переключателем. Ответы сверены с задачником.</li>' +
+        '<li><b>Микроэкономика</b> — С. Г. Серяков, «Микроэкономика» (ВАВТ, 2010); дополнительно — учебники Н. Г. Мэнкью и Р. Пиндайка, Д. Рубинфельда.</li>' +
+        '<li><b>Макроэкономика</b> — Н. Г. Мэнкью, «Macroeconomics»; номера глав и таблиц в примерах — по нему.</li>' +
+        '<li><b>Теория игр</b> — главы 6–9 пособия Д. Д. Киселева (равновесие Нэша, задача торга, кооперативные игры, аукционы) и стандартные темы курса.</li>',
+      srcNote:
+        'Тренажёры — неофициальное дополнение к курсам и не заменяют учебники. Права на учебники и задачи принадлежат их авторам.',
+      author: 'Автор — <a href="https://github.com/Musalimov">Musalimov</a>',
       foot: 'Нашли ошибку или есть идея? Напишите в <a href="https://github.com/Musalimov/VAVT-Math/issues">Issues на GitHub</a>. Исходники: <a href="https://github.com/Musalimov/VAVT-Math">github.com/Musalimov/VAVT-Math</a>.',
     },
     en: {
@@ -140,9 +153,22 @@
       i1h: 'Works offline',
       i1: 'Each app is a single HTML file. Download it and double-click: no internet needed.',
       i2h: 'Based on the course',
-      i2: 'Problems, notation and algorithms follow VAVT textbooks and problem books; answers are checked against them.',
-      i3h: 'Nothing is collected',
+      i2: 'Problems, notation and algorithms follow VAVT textbooks and problem books; answers are checked against them. <a href="#src">Sources</a>',
+      i3h: 'No data collected',
       i3: 'Settings and “read” marks stay in your browser only. No accounts, no analytics.',
+      srcH: 'Sources',
+      srcLead:
+        'The trainers follow the notation and methods of the VAVT courses, so your solutions match what is expected in seminars. Problem numbers and short statements are given for convenience; full statements are in the original textbooks.',
+      srcList:
+        '<li><b>Linear algebra</b> — the visual approach of 3Blue1Brown’s <a href="https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab"><i>Essence of linear algebra</i></a> video series (Grant Sanderson).</li>' +
+        '<li><b>Optimization methods</b> — D. D. Kiselev, <i>Selected Lectures on Optimization Methods</i> (VAVT, 2020), and seminar materials.</li>' +
+        '<li><b>Probability theory</b> — A. A. Basistov et al., <i>Probability Theory. Guidelines and Problem Book</i> (VAVT, 2014). As in the problem book, Φ(x) is the CDF of N(0; 1), i.e. the integral from −∞. If your course uses Φ₀(x) (the Laplace function from 0), switch to it with the toggle. Answers are checked against the problem book.</li>' +
+        '<li><b>Microeconomics</b> — S. G. Seryakov, <i>Microeconomics</i> (VAVT, 2010); additionally, textbooks by N. G. Mankiw and R. Pindyck &amp; D. Rubinfeld.</li>' +
+        '<li><b>Macroeconomics</b> — N. G. Mankiw, <i>Macroeconomics</i>; chapter and table numbers in the examples refer to it.</li>' +
+        '<li><b>Game theory</b> — chapters 6–9 of D. D. Kiselev’s textbook (Nash equilibrium, bargaining problem, cooperative games, auctions) plus standard course topics.</li>',
+      srcNote:
+        'The trainers are an unofficial supplement to the courses and do not replace the textbooks. Rights to the textbooks and problems belong to their authors. Titles of Russian textbooks are translated for reference; the originals are in Russian.',
+      author: 'Made by <a href="https://github.com/Musalimov">Musalimov</a>',
       foot: 'Found a mistake or have an idea? Open an <a href="https://github.com/Musalimov/VAVT-Math/issues">issue on GitHub</a>. Source: <a href="https://github.com/Musalimov/VAVT-Math">github.com/Musalimov/VAVT-Math</a>.',
     },
   };
