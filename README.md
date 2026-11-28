@@ -1,5 +1,11 @@
 # Математика наглядно
 
+<p align="right">
+  <a href="README.en.md">
+    <img src="https://img.shields.io/badge/English%20version-README-blue?style=for-the-badge" alt="English version">
+  </a>
+</p>
+
 Интерактивные тренажёры по математическим курсам для студентов ВАВТ: графики можно преобразовывать, задачи решаются по шагам, а встроенный справочник объясняет понятия интуитивно и строго.
 
 **Открыть онлайн:** [Математика наглядно — тренажёры для студентов ВАВТ](https://musalimov.github.io/VAVT-Math/)
