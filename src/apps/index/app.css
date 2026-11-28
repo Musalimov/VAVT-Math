@@ -276,10 +276,6 @@ footer {
 footer a {
   color: var(--accent);
 }
-.info a {
-  color: var(--accent);
-  white-space: nowrap;
-}
 .src {
   margin-top: 2.4rem;
   scroll-margin-top: 1rem;
